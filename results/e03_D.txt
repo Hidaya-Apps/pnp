@@ -1,0 +1,24 @@
+
+(D) required probing order on structured and random families
+  instance                           vars  cls min s (PP_s)  hardness    probes  learned     sec
+  PHP 3->2                              6    9            1         2         1        1     0.0
+  PHP 4->3                             12   22            2         3        54        9     0.0
+  PHP 5->4                             20   45            3         4      1341       91     0.0
+  PHP 6->5                             30   81            4         5     47046      428     1.2
+  Tseitin cubic |V|=4                   6   16            3         4       109        9     0.0
+  Tseitin cubic |V|=6                   9   24            4         5      1026       43     0.0
+  Tseitin cubic |V|=8                  12   32            4         5      3065       76     0.1
+  Tseitin cubic |V|=10                 15   40            4        >5     16070      140     1.3
+  Tseitin cubic |V|=12                 18   48         >max        >5         -        -     3.2
+  Tseitin cubic |V|=14                 21   56            4        >5     81351      291     5.3
+
+  random unsatisfiable 3-CNF, density 4.26, 8 instances per size
+     n  refuted by PP_2  refuted by PP_3  hardness<=3  hardness<=4  median CaDiCaL conflicts  max sec
+    20              8/8              8/8          8/8          8/8                        14      0.0
+    40              8/8              8/8          8/8          8/8                        45      0.1
+    60              7/8              8/8          5/8          8/8                       118      0.5
+    80              1/8              8/8          1/8      not run                       274      1.0
+   100              0/8          not run          0/8      not run                       678      0.4
+   130              0/8          not run      not run      not run                      2192      0.6
+   160              0/8          not run      not run      not run                      7940      1.0
+   200              0/8          not run      not run      not run                     24112      4.5

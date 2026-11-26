@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+.DS_Store
+*.o
+tools/drat-trim
+!tools/drat-trim.c
+.elan/
+.lake/
+*.olean
+/tmp/

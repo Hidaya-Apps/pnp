@@ -1,0 +1,57 @@
+family                                         mode  vars  tw<=  status  peak nodes  widest iface (vars: nodes)  nodes created     sec
+independent triples r=10                         be    30     2     SAT           3                        0: 0             30     0.0
+independent triples r=10                        inc    30     2     SAT          30                           -            165     0.0
+independent triples r=40                         be   120     2     SAT           3                        0: 0            120     0.0
+independent triples r=40                        inc   120     2     SAT         120                           -           2460     0.0
+independent triples r=160                        be   480     2     SAT           3                        0: 0            480     0.0
+independent triples r=160                       inc   480     2     SAT         480                           -          38640     0.1
+chain (window 3) n=100                           be   100     3     SAT           9                        3: 3            767     0.0
+chain (window 3) n=100                          inc   100     3     SAT         818                           -          49412     0.1
+chain (window 3) n=400                           be   400     3   UNSAT           9                        3: 3           2550     0.1
+chain (window 3) n=400                          inc   400     3   UNSAT        1044                           -         147280     0.3
+Tseitin cubic |V|=8                              be    12     4   UNSAT          15                        4: 7            184     0.0
+Tseitin cubic |V|=8                             inc    12     4   UNSAT          47                           -            554     0.0
+Tseitin cubic |V|=16                             be    24     6   UNSAT          21                        5: 9            504     0.0
+Tseitin cubic |V|=16                            inc    24     6   UNSAT        2619                           -          13648     0.0
+Tseitin cubic |V|=32                             be    48     8   UNSAT          29                       6: 11           1054     0.0
+Tseitin cubic |V|=32                            inc    48     8   LIMIT      162064                           -        1499999     2.7
+Tseitin cubic |V|=64                             be    96    15   UNSAT          57                      12: 23           2520     0.0
+Tseitin cubic |V|=128                            be   192    28   UNSAT         109                      22: 43           5682     0.0
+PHP 4->3 (hole-major elimination)            be_php    12     7   UNSAT          20                       8: 12            142     0.0
+PHP 4->3 (min-fill elimination)                  be    12     7   UNSAT          26                       7: 20            207     0.0
+PHP 4->3 (no projection)                    inc_php    12     7   UNSAT          37                           -            290     0.0
+PHP 5->4 (hole-major elimination)            be_php    20    12   UNSAT          43                      15: 24            397     0.0
+PHP 5->4 (min-fill elimination)                  be    20    12   UNSAT          97                      12: 79            890     0.0
+PHP 5->4 (no projection)                    inc_php    20    12   UNSAT         155                           -           1730     0.0
+PHP 6->5 (hole-major elimination)            be_php    30    19   UNSAT          77                      24: 40            918     0.0
+PHP 6->5 (min-fill elimination)                  be    30    19   UNSAT         382                     19: 128           4419     0.0
+PHP 6->5 (no projection)                    inc_php    30    19   UNSAT         522                           -           9036     0.0
+PHP 7->6 (hole-major elimination)            be_php    42    27   UNSAT         126                      35: 60           1873     0.0
+PHP 7->6 (min-fill elimination)                  be    42    27   UNSAT        1472                     27: 372          19785     0.0
+PHP 7->6 (no projection)                    inc_php    42    27   UNSAT        1673                           -          41631     0.1
+PHP 8->7 (hole-major elimination)            be_php    56    35   UNSAT         197                      48: 84           3491     0.0
+PHP 8->7 (min-fill elimination)                  be    56    35   UNSAT        6980                    35: 1251         109065     0.2
+PHP 8->7 (no projection)                    inc_php    56    35   UNSAT        4846                           -         172448     0.3
+PHP 9->8 (hole-major elimination)            be_php    72    45   UNSAT         284                     63: 112           6072     0.1
+PHP 9->8 (min-fill elimination)                  be    72    45   UNSAT        7763                    45: 4138         204800     0.3
+PHP 9->8 (no projection)                    inc_php    72    45   UNSAT       13567                           -         654904     1.6
+PHP 11->10 (hole-major elimination)          be_php   110    71   UNSAT         535                     99: 180          15738     0.2
+PHP 13->12 (hole-major elimination)          be_php   156   103   UNSAT         892                    143: 264          35071     0.8
+PHP 15->14 (hole-major elimination)          be_php   210   135   UNSAT        1394                    195: 364          70047     2.5
+graph-PHP m=8                                    be    27     9   UNSAT          33                       9: 19            528     0.0
+graph-PHP m=12                                   be    39     8   UNSAT          40                       8: 24            772     0.0
+graph-PHP m=16                                   be    51    10   UNSAT          66                      10: 48           1114     0.0
+graph-PHP m=20                                   be    63    12   UNSAT          77                      12: 64           1886     0.0
+1-in-3 (XOR & 2-CNF) n=30 sat=True               be    30     4     SAT          11                        4: 7            402     0.0
+1-in-3 (XOR & 2-CNF) n=60 sat=True               be    60     6     SAT          28                       6: 11           1054     0.0
+1-in-3 (XOR & 2-CNF) n=90 sat=True               be    90    10     SAT          81                      10: 53           2018     0.0
+random 3-CNF unsat n=20                          be    20    15   UNSAT         335                     15: 248           2933     0.0
+random 3-CNF unsat n=20                         inc    20    15   UNSAT         280                           -           2425     0.0
+random 3-CNF unsat n=30                          be    30    22   UNSAT        2309                    22: 1288          17773     0.0
+random 3-CNF unsat n=30                         inc    30    22   UNSAT        1437                           -          15967     0.1
+random 3-CNF unsat n=40                          be    40    28   UNSAT       14783                    28: 7599          93199     0.5
+random 3-CNF unsat n=40                         inc    40    28   UNSAT        7516                           -         105099     0.4
+random 3-CNF unsat n=50                          be    50    36 1/5 LIM      119336                  36: 225919         803504     5.4
+random 3-CNF unsat n=50                         inc    50    36   UNSAT       38886                           -         719023     3.1
+random 3-CNF unsat n=60                          be    60    41 5/5 LIM      347198                  40: 309957        1499999     5.6
+random 3-CNF unsat n=60                         inc    60    41 5/5 LIM      139629                           -        1499999     4.6

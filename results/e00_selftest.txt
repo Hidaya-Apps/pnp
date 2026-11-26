@@ -1,0 +1,8 @@
+2-SAT (SCC) vs brute force on 3000 random instances: mismatches = 0
+Horn-SAT (unit propagation) vs brute force on 2000 instances: mismatches = 0
+UP engine vs naive propagation on 3000 formulas x 4 assumption sets: mismatches = 0
+Tseitin: XOR recovery + Gaussian elimination vs CaDiCaL on 200 instances: mismatches = 0
+PHP generator + 3-CNF splitting: satisfiable iff pigeons <= holes  OK
+Ordering principle OP_n (n=3..6) unsatisfiable  OK
+Renamable-Horn test (Lewis): 1035 renamable of 2000, invalid renamings/unsat = 0
+ALL OK

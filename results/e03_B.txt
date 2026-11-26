@@ -1,0 +1,6 @@
+(B) cross-validation
+  PP_2 is complete on 2-CNF: 3000 random 2-CNFs, disagreements with SCC = 0
+  soundness: PP_2/PP_3 refuted a satisfiable formula in 0 cases
+  on 936 random unsatisfiable 3-CNFs (n<=8): violations of [width-3 => PP_3], [PP_2 => width-4], [PP_3 => width-5], [PP_2 => PP_3]: 0
+  violations of [hardness<=s+1 => PP_s refutes]: 0
+  PP_2 stuck on 0, PP_3 stuck on 0 of these small random instances

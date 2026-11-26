@@ -1,0 +1,28 @@
+sanity (300 random formulas, n<=6): [certificate at degree n exists] == [unsatisfiable] violated 0 times
+
+family                           vars clauses  field  least Nullstellensatz degree     sec
+Tseitin cubic |V|=4                 6      16  GF(2)                             3     0.0
+Tseitin cubic |V|=4                 6      16  GF(3)                             5     0.0
+Tseitin cubic |V|=6                 9      24  GF(2)                             3     0.0
+Tseitin cubic |V|=6                 9      24  GF(3)                             5     0.1
+Tseitin cubic |V|=8                12      32  GF(2)                             3     0.0
+Tseitin cubic |V|=8                12      32  GF(3)                             5     0.1
+Tseitin cubic |V|=10               15      40  GF(2)                             3     0.0
+Tseitin cubic |V|=12               18      48  GF(2)                             3     0.0
+PHP 3->2                            6       9  GF(2)                             4     0.0
+PHP 3->2                            6       9  GF(3)                             4     0.0
+PHP 4->3                           12      22  GF(2)                             6     0.0
+PHP 4->3                           12      22  GF(3)                             6     0.3
+PHP 5->4                           20      45  GF(2)                           > 5     0.1
+random 3-CNF unsat n=8 #0           8      34  GF(2)                             4     0.0
+random 3-CNF unsat n=8 #1           8      34  GF(2)                             5     0.0
+random 3-CNF unsat n=8 #2           8      34  GF(2)                             4     0.0
+random 3-CNF unsat n=10 #0         10      43  GF(2)                             5     0.0
+random 3-CNF unsat n=10 #1         10      43  GF(2)                             5     0.0
+random 3-CNF unsat n=10 #2         10      43  GF(2)                             5     0.0
+random 3-CNF unsat n=12 #0         12      51  GF(2)                             5     0.0
+random 3-CNF unsat n=12 #1         12      51  GF(2)                             5     0.0
+random 3-CNF unsat n=12 #2         12      51  GF(2)                             5     0.0
+random 3-CNF unsat n=14 #0         14      60  GF(2)                             5     0.0
+random 3-CNF unsat n=14 #1         14      60  GF(2)                             5     0.0
+random 3-CNF unsat n=14 #2         14      60  GF(2)                             5     0.0

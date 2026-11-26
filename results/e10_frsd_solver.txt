@@ -1,0 +1,65 @@
+instance                                        vars  answer        D      M        U  tw<=    sec CaDiCaL confl. Kissat s  base cases used
+--- class 1 single clause
+(a|b|c)                                            3     SAT        1      3        6     2    0.0              0     0.00  dual-Horn:1
+--- class 2 two linked clauses
+(x|a|b)(~x|a|b)                                    3     SAT        1      6       12     2    0.0              0     0.00  dual-Horn:1
+--- class 3 shared +/- variables
+4-clause example of the brief                      5     SAT        2     12       36     2    0.0              0     0.00  dual-Horn:1
+the same + (~a)(~c)  [unsat]                       5   UNSAT        0      0        3     -    0.0              2     0.00  -
+--- class 4 independent components
+100 disjoint 3-clauses                           300     SAT        1    300      600     2    0.0              0     0.00  dual-Horn:1
+1000 disjoint 3-clauses                         3000     SAT        1   3000     6000     2    1.2              0     0.00  dual-Horn:1
+150 disjoint random blocks (12 vars each)       1800   UNSAT        9  22227    44454    10    3.2             18     0.00  2-SAT core:1
+--- class 5 misleading local structure
+deceptive planted n=60                            60     SAT        5    738     2214    40    0.0              0     0.00  -
+deceptive planted n=120                          120     SAT        7   1476     4428    82    0.2              0     0.00  2-SAT:1
+deceptive planted n=240                          240     SAT       15   2952     8856   164    2.5              0     0.00  2-SAT:1
+chain (window 3) n=200                           200   UNSAT       93   1656     6624     3    0.1              8     0.00  2-SAT:1
+chain (window 3) n=800                           800   UNSAT      433   6732    26928     3    3.5             55     0.00  2-SAT core:4
+--- class 6/9 Tseitin (no local contradiction)
+cubic expander |V|=20                             30   UNSAT        1    240      480     6    0.0           1042     0.00  affine:1
+cubic expander |V|=60                             90   UNSAT        1    720     1440    17    0.0         674336     0.35  affine:1
+cubic expander |V|=200                           300   UNSAT        1   2400     4800    47    0.1        5000001    18.61  affine:1
+5x5 torus (degree 4)                              50   UNSAT        1    800     1600    15    0.0          31474     0.10  affine:1
+--- class 7 random 3-SAT at threshold
+unsat n=40                                        40   UNSAT        6    510     2040    26    0.0             37     0.00  -
+sat   n=40                                        40     SAT       17    510     2040    27    0.0             27     0.00  2-SAT:1, 2-SAT core:1
+unsat n=60                                        60   UNSAT       48    768     3072    41    0.1            137     0.00  2-SAT core:6
+sat   n=60                                        60     SAT       40    768     3072    42    0.1             11     0.01  2-SAT:1, 2-SAT core:3
+unsat n=80                                        80   UNSAT       86   1023     4092    55    0.2            257     0.01  2-SAT core:9
+sat   n=80                                        80     SAT       95   1023     4092    55    0.2             76     0.01  2-SAT:1, 2-SAT core:7
+unsat n=100                                      100   UNSAT      453   1278     5112    69    0.9            811     0.01  2-SAT core:40
+sat   n=100                                      100     SAT      110   1278     4912    70    0.3            331     0.02  2-SAT core:7, renamable-Horn:1
+--- class 8 pigeonhole
+PHP 6->5                                          30   UNSAT      139    180      720    19    0.0            133     0.00  2-SAT:36
+PHP 6->5 (iso states)                             30   UNSAT       45    180      720    19    0.0            133     0.00  2-SAT:13
+PHP 8->7                                          56   UNSAT     2386    448     1792    35    0.7           7130     0.01  2-SAT:669
+PHP 8->7 (iso states)                             56   UNSAT      161    448     1792    35    0.2           7130     0.01  2-SAT:11
+PHP 10->9                                         90   UNSAT    58134    900     3600    57   23.2         267023     0.20  2-SAT:8202
+PHP 10->9 (iso states)                            90   UNSAT      456    900     3600    57    1.8         267023     0.20  2-SAT:15
+PHP 8->7 as 3-CNF                                 88   UNSAT     4668    512     2048    35    1.7           2774     0.01  2-SAT:652, 2-SAT core:849
+--- class 10 high treewidth
+random 3-SAT density 3.0 n=100                   100     SAT        8    900     2700    57    0.1              2     0.00  renamable-Horn:1
+random 3-SAT density 3.0 n=200                   200     SAT       27   1800     5400   120    0.9             20     0.02  renamable-Horn:1
+--- class 11 short proofs, large width
+ordering principle OP_6                           30   UNSAT       72    450     1800    23    0.0             12     0.00  2-SAT:3
+ordering principle OP_6 as 3-CNF                  42   UNSAT       79    474     1896    23    0.0             48     0.00  2-SAT:5, renamable-Horn:1
+ordering principle OP_8                           56   UNSAT     2045   1176     4704    39    1.2             40     0.00  -
+ordering principle OP_8 as 3-CNF                  88   UNSAT       63   1240     4960    39    0.2             82     0.00  -
+ordering principle OP_10                          90   UNSAT    23802   2430     9720    63   19.3             89     0.00  -
+ordering principle OP_10 as 3-CNF                150   UNSAT      255   2550    10200    63    1.1            136     0.00  -
+--- class 12 adversarial
+graph-PHP m=10 (random, 3 holes/pigeon)           33   UNSAT       26    133      532    10    0.0             18     0.00  2-SAT:1, 2-SAT core:1
+graph-PHP m=10 (iso states)                       33   UNSAT       26    133      532    10    0.0             18     0.00  2-SAT:1, 2-SAT core:1
+graph-PHP m=14 (random, 3 holes/pigeon)           45   UNSAT       21    215      860    12    0.0             22     0.00  2-SAT:1, 2-SAT core:2
+graph-PHP m=14 (iso states)                       45   UNSAT       21    215      860    12    0.0             22     0.00  2-SAT:1, 2-SAT core:2
+graph-PHP m=18 (random, 3 holes/pigeon)           57   UNSAT       36    273     1092    12    0.0             29     0.00  2-SAT core:3
+graph-PHP m=18 (iso states)                       57   UNSAT       36    273     1092    12    0.0             29     0.00  2-SAT core:3
+1-in-3 = XOR & 2-CNF, n=40                        40     SAT        3     26      185     2    0.0              0     0.00  2-SAT:1
+1-in-3 = XOR & 2-CNF, n=60                        60     SAT        9    522     1554     5    0.0              0     0.00  2-SAT:2
+1-in-3 = XOR & 2-CNF, n=80                        80     SAT        4    896     2688    11    0.0              3     0.00  -
+Tseitin via AND/OR gates |V|=10                   45   UNSAT       43    250     1000     4    0.0             53     0.00  2-SAT:4, 2-SAT core:6, affine core:4
+Tseitin via AND/OR gates |V|=16                   72   UNSAT       87    400     1600     6    0.0            256     0.00  2-SAT:2, 2-SAT core:6
+Tseitin via AND/OR gates |V|=22                   99   UNSAT      615    550     2200     8    0.4            420     0.00  2-SAT:4, 2-SAT core:114, affine core:16
+
+answers agree with CaDiCaL on every instance that finished: True []

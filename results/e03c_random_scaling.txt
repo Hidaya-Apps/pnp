@@ -1,0 +1,10 @@
+random unsatisfiable 3-CNF, density 4.26, 8 instances per size
+   n  pairs PP_2  triples PP_3  nested depth<=4  median PP_3 probes  median CaDiCaL conflicts  max sec
+  20        8/8          8/8              8/8                  94                        14      0.0
+  40        8/8          8/8              8/8                 948                        45      0.0
+  60        7/8          8/8              8/8                8910                       118      0.5
+  80        1/8          8/8              8/8               48395                       274      2.1
+ 100        0/8          8/8          not run              609531                       678      6.2
+ 120        0/8          5/8          not run             6998896                      1724    137.8
+ 140        0/8          1/8          not run             9050669                      3078    151.6
+ 160        0/8          0/8          not run            13527136                      7940    121.7

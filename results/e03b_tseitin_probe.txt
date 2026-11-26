@@ -1,0 +1,8 @@
+graph                                  vars  cls  min s  hardness  res.width    sec
+K4 (4 vertices, 6 edges)                  6   16      3         4          4    0.0
+K3,3 (6 vertices, 9 edges)                9   24      4         5          5    2.5
+prism (6 vertices, 9 edges)               9   24      4         5          4    0.3
+cube Q3 (8 vertices, 12 edges)           12   32     >4      >max          5   55.3
+Wagner graph (8 vertices, 12 edges)      12   32     >4      >max          5   58.3
+Petersen (10 vertices, 15 edges)         15   40     >4      >max          -    0.5
+Heawood (14 vertices, 21 edges)          21   56     >3      >max          -    0.2

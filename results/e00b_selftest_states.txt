@@ -1,0 +1,2 @@
+1579 instances; disagreements with CaDiCaL per architecture: {'dp': 0, 'tree': 0, 'syn': 0, 'syn_mf': 0, 'iso': 0, 'bdd_inc': 0, 'bdd_be': 0}
+ALL OK

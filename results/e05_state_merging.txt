@@ -1,0 +1,38 @@
+family                              vars      tree       syn syn(minfill)       iso  max state size M     sec
+independent triples r=10              30        10        11            -         -                30     0.0
+independent triples r=20              60        20        21            -         -                60     0.0
+independent triples r=40             120        40        41            -         -               120     0.0
+independent triples r=80             240        80        81            -         -               240     0.0
+independent triples r=160            480       160       161            -         -               480     0.0
+chain (window 3) n=50                 50         -        28           28         -               291     0.0
+chain (window 3) n=100               100         -        50           59         -               570     0.0
+chain (window 3) n=200               200         -       106          118         -              1152     0.0
+chain (window 3) n=400               400         -        68          132         -              2283     0.1
+PHP 4->3                              12         8         8            -         5                48     0.0
+PHP 5->4                              20        51        41            -        14               100     0.0
+PHP 6->5                              30       374       164            -        30               180     0.0
+PHP 7->6                              42      3245       557            -        55               294     0.2
+PHP 8->7                              56     32780      1700            -        91               448     1.3
+PHP 9->8                              72    378343      4825            -       140               648    11.9
+PHP 10->9                             90         -     13004            -       204               900     2.9
+PHP 11->10                           110         -         -            -       285              1210     1.2
+PHP 12->11                           132         -         -            -       385              1584     2.6
+graph-PHP m=8 (3 holes/pigeon)        27         -        19            -        19               123     0.0
+graph-PHP m=12 (3 holes/pigeon)       39         -        54            -        52               135     0.0
+graph-PHP m=16 (3 holes/pigeon)       51         -        22            -        22               223     0.0
+graph-PHP m=20 (3 holes/pigeon)       63         -        67            -        67               267     0.0
+graph-PHP m=24 (3 holes/pigeon)       75         -        68            -        68               313     0.0
+Tseitin cubic |V|=8                   12         -        13            -         5                96     0.0
+Tseitin cubic |V|=12                  18         -        35            -         7               144     0.0
+Tseitin cubic |V|=16                  24         -       159            -         9               192     0.0
+Tseitin cubic |V|=20                  30         -       307            -        11               240     0.0
+Tseitin cubic |V|=24                  36         -       263            -        13               288     0.0
+Tseitin cubic |V|=28                  42         -       203            -        15               336     0.0
+random 3-CNF unsat n=20               20         7         7           22         -               255     0.0
+random 3-CNF unsat n=30               30        13        13           65         -               384     0.0
+random 3-CNF unsat n=40               40        15        15           83         -               510     0.1
+random 3-CNF unsat n=50               50        39        39          304         -               639     0.2
+random 3-CNF unsat n=60               60        41        41          550         -               768     0.3
+random 3-CNF unsat n=70               70        70        70         1250         -               894     1.1
+
+least-squares fit on random unsat 3-CNF (best of the two orders):  D(n) ~ 2^(0.067 n + 1.47)   i.e. D multiplies by 1.6 for every 10 extra variables

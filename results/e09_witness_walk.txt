@@ -1,0 +1,24 @@
+planted 2-SAT, 3n clauses, exactly one true literal per clause
+     n  median flips to a solution  flips / n^2  log2(flips)/n  P[flip moves toward the reference solution]  solved
+    25                          94        0.151          0.262                                        0.505   12/12
+    50                         430        0.172          0.175                                        0.494   12/12
+   100                        1506        0.151          0.106                                        0.503   12/12
+   200                        4268        0.107          0.060                                        0.504   12/12
+   400                       28544        0.178          0.037                                        0.500   12/12
+random satisfiable 3-SAT at density 4.2 (restart every 3n flips)
+     n  median flips to a solution  flips / n^2  log2(flips)/n  P[flip moves toward the reference solution]  solved
+    20                         230        0.576          0.392                                        0.518   12/12
+    30                         685        0.761          0.314                                        0.520   12/12
+    40                        6277        3.923          0.315                                        0.510   12/12
+    50                       15442        6.177          0.278                                        0.512   12/12
+    60                       61857       17.183          0.265                                        0.508   12/12
+    70                       95168       19.422          0.236                                        0.514   12/12
+deceptive planted 3-SAT: one true literal per clause (restart every 3n flips)
+     n  median flips to a solution  flips / n^2  log2(flips)/n  P[flip moves toward the reference solution]  solved
+    10                          26        0.255          0.467                                        0.489   12/12
+    15                          64        0.284          0.400                                        0.469   12/12
+    20                         159        0.398          0.366                                        0.483   12/12
+    25                         145        0.232          0.287                                        0.481   12/12
+    30                         349        0.388          0.282                                        0.482   12/12
+    35                         379        0.309          0.245                                        0.482   12/12
+    40                         834        0.521          0.243                                        0.482   12/12

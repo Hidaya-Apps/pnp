@@ -1,0 +1,20 @@
+r | 3^r | (3/2)^r | recursive LB ceil(3k/2) | exact kappa(r) | greedy UB | (3/2)^r(1+r ln2) | union==F_r verified
+1 |     3 |     1.50 |     2 |     2 |    2 |      2.5 | yes  [0.0s]
+    optimal M (the letter excluded in each block, 0=a,1=b,2=c): [(0,), (1,)]
+2 |     9 |     2.25 |     3 |     3 |    3 |      5.4 | yes  [0.0s]
+    optimal M (the letter excluded in each block, 0=a,1=b,2=c): [(0, 0), (1, 2), (2, 1)]
+3 |    27 |     3.38 |     5 |     5 |    6 |     10.4 | yes  [0.0s]
+    optimal M (the letter excluded in each block, 0=a,1=b,2=c): [(0, 0, 0), (1, 1, 2), (1, 2, 1), (2, 1, 1), (2, 2, 2)]
+4 |    81 |     5.06 |     8 |     8 |    9 |     19.1 | yes  [0.1s]
+5 |   243 |     7.59 |    12 |    12 |   16 |     33.9 | yes  [12.0s]
+6 |   729 |    11.39 |    18 |     ? |   21 |     58.8 | greedy cover: yes  [0.9s]
+7 |  2187 |    17.09 |    27 |     ? |   46 |    100.0 | greedy cover: yes  [14.0s]
+8 |  6561 |    25.63 |    41 |     ? |    ? |    167.7 |   [0.0s]
+
+Independent brute force over arbitrary majority-closed (= 2-CNF) pieces:
+  r=1: cover of the 7 solutions by 1 2-CNF relation(s) exists? False   [4 search nodes, 0.0s]
+  r=1: cover of the 7 solutions by 2 2-CNF relation(s) exists? True   [7 search nodes, 0.0s]
+  r=2: cover of the 49 solutions by 2 2-CNF relation(s) exists? False   [4204 search nodes, 0.1s]
+  r=2: cover of the 49 solutions by 3 2-CNF relation(s) exists? True   [4499 search nodes, 0.0s]
+  r=3, k=4: search timed out (not certified by brute force)
+  r=3, k=5: search timed out (not certified by brute force)

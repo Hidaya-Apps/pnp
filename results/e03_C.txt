@@ -1,0 +1,28 @@
+
+(C) smallest unsatisfiable formulas on which the s-probing closure is stuck
+  s=1, n=2: none  [0.0s]
+  s=1, n=3: found  [0.0s]
+    with at most 7 clauses: none
+  => s=1: smallest stuck formula has n=3 variables, 8 clauses (widths [3])
+     independent check: unsatisfiable=True, PP_1 refutes=False (probes=6, learned=0)
+     hardness (nested probing depth) = 3, resolution width = 3
+     XOR structure: 2 parity constraints [((1, 2, 3), 1), ((1, 2, 3), 0)], other clauses: 0
+     formula: [(-1, -2, -3), (-1, -2, 3), (-1, 2, -3), (-1, 2, 3), (1, -2, -3), (1, -2, 3), (1, 2, -3), (1, 2, 3)]
+  s=2, n=2: none  [0.0s]
+  s=2, n=3: none  [0.0s]
+  s=2, n=4: none  [0.0s]
+  s=2, n=5: none  [0.0s]
+  s=2, n=6: found  [0.0s]
+    with at most 15 clauses: none
+  => s=2: smallest stuck formula has n=6 variables, 16 clauses (widths [3])
+     independent check: unsatisfiable=True, PP_2 refutes=False (probes=72, learned=0)
+     hardness (nested probing depth) = 4, resolution width = 3
+     XOR structure: 4 parity constraints [((1, 2, 3), 1), ((1, 2, 5), 1), ((3, 4, 6), 1), ((4, 5, 6), 0)], other clauses: 0
+     formula: [(-1, -2, 3), (-1, 2, -3), (1, -2, -3), (1, 2, 3), (-1, -2, 5), (-1, 2, -5), (1, -2, -5), (1, 2, 5), (-3, -4, 6), (-3, 4, -6), (3, -4, -6), (3, 4, 6), (-4, -5, -6), (-4, 5, 6), (4, -5, 6), (4, 5, -6)]
+  s=3, n=2: none  [0.0s]
+  s=3, n=3: none  [0.0s]
+  s=3, n=4: none  [0.0s]
+  s=3, n=5: none  [0.1s]
+  s=3, n=6: none  [0.3s]
+  s=3, n=7: none  [6.1s]
+  s=3, n=8: unknown  [335.9s]

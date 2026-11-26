@@ -1,0 +1,9 @@
+Cook's extended-resolution refutation of PHP^{n+1}_n as a factorial recursion
+  n orig vars  new vars    defs  RUP lemmas lemmas/n^4  own checker    drat-trim  CaDiCaL conflicts (plain PHP)  CaDiCaL (PHP + defs)
+  2         6         2       8           5      0.312      OK 0.0s     VERIFIED                              2                     2
+  3        12         8      32          20      0.247      OK 0.0s     VERIFIED                              7                    24
+  4        20        20      80          60      0.234      OK 0.0s     VERIFIED                             32                    97
+  5        30        40     160         145      0.232      OK 0.0s     VERIFIED                            133                   249
+  6        42        70     280         301      0.232      OK 0.0s     VERIFIED                           1044                  1007
+  7        56       112     448         560      0.233      OK 0.0s     VERIFIED                           7130                  6045
+  8        72       168     672         960      0.234      OK 0.0s     VERIFIED                          31719                 37940

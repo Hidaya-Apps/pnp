@@ -1,0 +1,2 @@
+2641 instances x 7 solver configurations; disagreements with CaDiCaL per configuration: [0, 0, 0, 0, 0, 0, 0]
+ALL OK

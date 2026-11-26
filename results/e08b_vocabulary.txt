@@ -1,0 +1,31 @@
+     PHP  closure formula given to the closure   new names  refuted rounds     probes states learned      sec
+    5->4     PP_2 F alone                                0    stuck      2       1640             40      0.0
+    5->4     PP_2 F + cook                              20    stuck      2       6561            161      0.2
+    5->4     PP_2 F + cook + chain + pairs              49      YES      1       1698            143      0.0
+    5->4     PP_3 F alone                                0      YES      1       1341             91      0.0
+    5->4     PP_3 F + cook                              20      YES      1       4202            216      0.1
+    5->4     PP_3 F + cook + chain                      20      YES      1       4202            216      0.1
+    6->5     PP_2 F alone                                0    stuck      2       3675             75      0.0
+    6->5     PP_2 F + cook                              40    stuck      2      20006            406      0.3
+    6->5     PP_2 F + cook + chain + pairs             119      YES      1      18322            814      0.4
+    6->5     PP_3 F alone                                0    stuck      2      60635             75      0.6
+    6->5     PP_3 F + cook                              40    stuck      2     795014           1758     27.6
+    6->5     PP_3 F + cook + chain                      45      YES      1      73474           1394      2.8
+    7->6     PP_2 F alone                                0    stuck      2       7182            126      0.0
+    7->6     PP_2 F + cook                              70    stuck      2      51058            882      1.1
+    7->6     PP_2 F + cook + chain + pairs             242      YES      1      58616           2134      1.6
+    7->6     PP_3 F alone                                0    stuck      2     171542            126      1.9
+    7->6     PP_3 F + cook                              70    stuck      2    3337674           4478    129.2
+    7->6     PP_3 F + cook + chain                      87      YES      1     541885           4047     27.2
+    8->7     PP_2 F alone                                0    stuck      2      12740            196      0.1
+    8->7     PP_2 F + cook                             112    stuck      2     114618           1722      3.2
+    8->7     PP_2 F + cook + chain + pairs             438      YES      1     157158           4950      6.6
+    9->8     PP_2 F alone                                0    stuck      2      21024            288      0.2
+    9->8     PP_2 F + cook                             168    stuck      2     233502           3102      7.7
+    9->8     PP_2 F + cook + chain + pairs             730      YES      1     372896          10458     19.8
+   10->9     PP_2 F alone                                0    stuck      2      32805            405      0.3
+   10->9     PP_2 F + cook                             240    stuck      2     440847           5247     18.0
+   10->9     PP_2 F + cook + chain + pairs            1144      YES      1     806114          20522     49.4
+  11->10     PP_2 F alone                                0    stuck      2      48950            550      0.5
+  11->10     PP_2 F + cook                             330    stuck      2     782837           8437     36.0
+  11->10     PP_2 F + cook + chain + pairs            1709      YES      1    1617850          37897    109.3

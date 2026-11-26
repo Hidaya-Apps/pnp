@@ -1,0 +1,22 @@
+family                          vars clauses  status  peak #clauses peak width     sec
+independent triples r=10          30      10     SAT             10          3     0.0
+independent triples r=100        300     100     SAT            100          3     0.0
+independent triples r=1000      3000    1000     SAT           1000          3     0.6
+chain (window 3) n=100           100     200     SAT            190          4     0.0
+chain (window 3) n=400           400     800   UNSAT            761          5     0.0
+PHP 4->3                          12      22   UNSAT             22          4     0.0
+PHP 5->4                          20      45   UNSAT             72          9     0.0
+PHP 6->5                          30      81   UNSAT            421         16     0.1
+PHP 7->6                          42     133   LIMIT         585648         25     3.4
+Tseitin cubic |V|=8               12      32   UNSAT             32          4     0.0
+Tseitin cubic |V|=12              18      48   UNSAT             56          6     0.0
+Tseitin cubic |V|=16              24      64   UNSAT            512          9     0.1
+Tseitin cubic |V|=20              30      80   UNSAT            384          9     0.0
+Tseitin cubic |V|=24              36      96   UNSAT            768         10     0.2
+Tseitin cubic |V|=28              42     112   UNSAT            768         10     0.2
+random 3-CNF unsat n=10           10      43  5 runs      median 47          6     0.0
+random 3-CNF unsat n=15           15      64  5 runs      median 76          6     0.0
+random 3-CNF unsat n=20           20      85  5 runs     median 172          7     0.0
+random 3-CNF unsat n=25           25     106  5 runs     median 453          9     0.1
+random 3-CNF unsat n=30           30     128  5 runs     median 941         10     0.6
+random 3-CNF unsat n=35           35     149  5 runs    median 2099         12     2.5

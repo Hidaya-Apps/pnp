@@ -1,0 +1,16 @@
+  [OK] (i) permanent addition formula on 40 random integer matrices (n <= 5)
+  [OK] (ii) rank-r permanent from colour counts == Ryser on 40 random instances (n <= 7, r <= 3)
+       e.g. n=7, r=3: 26 colour-count states (bound C(n+r-1,r-1) = 36) instead of 2^7 = 128 subsets
+  [OK] (iii) per(block-diagonal + rank r) from per-block colour tables == Ryser on 25 instances
+  [OK] (iv) P'(t0) from single-row/column-deleted permanents (12 random 4x4 polynomial matrices)
+  [OK] (iv) P''(t0) from formula (3.1): only |S|=|T|<=2 submatrix permanents needed
+  [OK] (iv) Hermite interpolation: 3 points x 3 derivative orders recover P(0) = per(A(0)) (deg P = 8)
+  [OK] (v) A = L R = L J R' and B = L I R' is block-diagonal by colour (20 random sparse 8x8 matrices)
+  [OK] (vi) l=4, degree d=2: J(0)=X^(tensor l) by construction; J(i)-E is i-nice for every i: True; rank(E) = 2 = #points where p misses parity = 2 (out of 2^l = 16)
+  [OK] (vi) l=6, degree d=2: J(0)=X^(tensor l) by construction; J(i)-E is i-nice for every i: True; rank(E) = 14 = #points where p misses parity = 14 (out of 2^l = 64)
+  [OK] (vi) l=6, degree d=4: J(0)=X^(tensor l) by construction; J(i)-E is i-nice for every i: True; rank(E) = 2 = #points where p misses parity = 2 (out of 2^l = 64)
+  [OK] (vii) SWAP = I - 2 * singlet projector (exchange of two bits is a rank-one perturbation of the identity)
+  [OK] (viii) toy deformation: H(0) = #F, deg H <= #cross clauses, H(1) = (block-X sum) * (block-Y sum), and #F = sum_j (-1)^j H^(j)(1)/j!   [30 random 8-variable formulas]
+       example: #F = 51;  H(T) = 51T^0 + 6T^1 + -7T^2 + 0T^3;  H(1) = 5 * 10 = 50
+
+RESULT: all building-block identities verified
